@@ -1,0 +1,24 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Environment and secret files
+.env
+.env.*
+env.production
+*.pem
+*.key
+
+# Editor and IDE configs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and caches
+*.log
+npm-debug.log*
+.cache/
+__pycache__/
+*.tmp
